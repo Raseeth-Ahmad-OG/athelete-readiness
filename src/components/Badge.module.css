@@ -1,0 +1,37 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.high {
+  color: var(--risk-high);
+  background: var(--risk-high-soft);
+}
+.moderate {
+  color: var(--risk-moderate);
+  background: var(--risk-moderate-soft);
+}
+.low {
+  color: var(--risk-low);
+  background: var(--risk-low-soft);
+}
+
+.status {
+  font-weight: 500;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+.status_modified {
+  border-style: dashed;
+}
+.status_rest {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+}

@@ -1,0 +1,232 @@
+.page {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.back {
+  justify-self: start;
+  display: inline-flex;
+  gap: 6px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.back:hover {
+  text-decoration: underline;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+}
+.header h1 {
+  font-size: 26px;
+}
+.meta {
+  margin: var(--space-1) 0 0;
+  color: var(--text-muted);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: var(--space-4);
+  align-items: start;
+}
+.main,
+.side {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.card {
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.cardTitle {
+  font-size: 16px;
+  margin-bottom: var(--space-4);
+}
+
+/* Metrics */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4) var(--space-5);
+  margin: 0;
+}
+.metric dt {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.metric dd {
+  margin: 0;
+}
+.metricValue {
+  font-size: 24px;
+  font-weight: 700;
+}
+.metricHint {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Chart */
+.figure {
+  margin: 0;
+}
+.chartSummary {
+  margin-bottom: var(--space-3);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+.chart {
+  width: 100%;
+  min-height: 260px;
+}
+.dataTable {
+  margin-top: var(--space-3);
+  font-size: 14px;
+}
+.dataTable summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+.dataTable table {
+  margin-top: var(--space-2);
+  border-collapse: collapse;
+}
+.dataTable th,
+.dataTable td {
+  padding: 4px 16px 4px 0;
+  text-align: left;
+}
+
+/* Status form */
+.suggestion {
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+}
+.options {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-4);
+  padding: 0;
+  border: 0;
+}
+.option {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+.option:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.option input {
+  margin-top: 4px;
+  accent-color: var(--accent);
+}
+.optionLabel {
+  display: block;
+  font-weight: 600;
+}
+.current {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+.optionHelp {
+  display: block;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.noteField {
+  display: grid;
+  gap: var(--space-1);
+  margin-bottom: var(--space-4);
+}
+.noteField label {
+  font-weight: 600;
+  font-size: 14px;
+}
+.noteField label span {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+.noteField textarea {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  resize: vertical;
+}
+.noteField textarea[aria-invalid='true'] {
+  border-color: var(--risk-high);
+}
+.fieldError {
+  margin: var(--space-2) 0 0;
+  color: var(--risk-high);
+  font-size: 14px;
+}
+.formFeedback:empty {
+  display: none;
+}
+.success {
+  margin: var(--space-3) 0 0;
+  color: var(--risk-low);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Notes */
+.empty {
+  margin: 0;
+  color: var(--text-muted);
+}
+.notes {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.notes li {
+  padding-left: var(--space-3);
+  border-left: 2px solid var(--border);
+}
+.noteHead {
+  margin: 0;
+  font-size: 14px;
+}
+.noteText {
+  margin: 2px 0 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card {
+    padding: var(--space-4);
+  }
+}

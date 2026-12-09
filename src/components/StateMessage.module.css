@@ -1,0 +1,28 @@
+.box {
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+.error {
+  border-style: solid;
+  border-color: var(--risk-high);
+  background: var(--risk-high-soft);
+}
+.title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 16px;
+}
+.body {
+  margin: var(--space-2) auto 0;
+  max-width: 46ch;
+  color: var(--text-muted);
+}
+.error .body {
+  color: var(--text);
+}
+.action {
+  margin-top: var(--space-4);
+}
